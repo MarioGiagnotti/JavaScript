@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="AlterVista - Editor HTML"/>
+  <title>Il negozio di Mario</title>
+    <script type="text/javascript" src="negozio.js"></script>
+<style>
+#tabellasconti{
+    top: 50%;
+    left:35%;
+    position: absolute;
+}
+</style>
+</head>
+<body>
+<h1>Il negozio di Mario</h1>
+<table border = 3><tr><td> <img src= immaginiNegozio/ananas.jpg width = 200></td>
+<td> <img src= immaginiNegozio/avocado.jpg width = 200></td>
+<td> <img src= immaginiNegozio/papaya.jpg width = 200></td>
+<td> <img src= immaginiNegozio/fragole.jpg width = 200></td>
+<td> <img src= immaginiNegozio/banane.jpg width = 200></td></tr>
+<tr><td> 10 euro al pezzo</td>
+<td> 15 euro  confezione da 10 pezzi</td>
+<td> 5 euro al pezzo</td>
+<td> 8 euro alla cassetta</td>
+<td> 20 euro alla cassa</td></tr>
+</table>
+<div id=modulo>
+<form>
+<h2>Quale prodotto vuoi acquistare? </h2>
+<table><tr><td> nome</td>
+	<td><input type=text name=nome onFocus=svuota(this.form.nome)> </td></tr>
+<tr><td> prodotto</td>
+	<td><select name=prod >
+	   <option>ananas</option>
+	   <option>avocado</option>
+	   <option>papaya</option>
+	   <option>fragole</option>
+	   <option>banane</option>
+	</select></td></tr>
+<tr><td> numero confezioni</td>
+	<td><input type=text name=conf onFocus=svuota(this.form.conf)></td></tr>
+<tr><td> <input type=button name=invia value=ordina onClick=ordina(this.form)></td>
+	<td><input type=reset name=reset value=annulla></td></tr>
+</table>
+<textarea name=conferma rows=4 cols=50 readonly=readonly>
+</textarea>
+</form></div>
+<div id=tabellasconti>
+<table border=1><tr>
+<td colspan=2> sconti per ordini</td></tr>
+<tr><td>inferiori a 50 euro</td>
+<td>nessuno sconto</td></tr>
+<tr><td>inferiori a 100 euro</td>
+<td>sconto del 5%</td></tr>
+<tr><td>superiori o uguali a 100 euro</td>
+<td>sconto del 10%</td>
+</tr></table></div>
+</body>
+</html>

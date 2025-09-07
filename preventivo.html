@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+<title>Villaggio Vacanze</title>
+<LINK rel="stylesheet" type="text/css" href="stile.css" />
+<script language=javaScript  src="preventivo.js" ></script>
+</head>
+<body>
+    <div class=wrapper>
+        <div class=banner>
+            <p align=center>
+                <img src=immagini/logo.jpg />
+            </p>
+        </div>
+        <div class=categorie>
+            <a href=preventivo.html>Richiedi un preventivo</a>
+        </div>
+        <div class=contenuti>
+            <h1>Richiesta preventivo</h1>
+            <form>
+<table>
+<tr>
+<td>nome</td><td><input type=text name=nome id=nome></td>
+</tr>
+<tr>
+<td>indirizzo mail</td><td><input type=text name=mail id=mail></td>
+</tr>
+<tr>
+<td>tipo di sistemazione</td><td>campeggio<input type=radio name=sistem id=sistem checked value=1></td>
+</tr>
+<tr>
+<td>&nbsp</td><td>bungalow<input type=radio name=sistem id=sistem value=2></td>
+</tr>
+<tr>
+<td>numero di giorni</td><td><input type=text name=giorni id=giorni></td>
+</tr>
+<tr>
+<td>numero persone</td><td><input type=text name=numero id=numero></td>
+</tr>
+</table>
+<br />
+<table>
+<tr>
+<td>CAMPEGGIO</td>
+<td>elettricità</td><td><input type=checkbox name=elettr id=elettr></td>
+</tr>
+<tr>
+<td>&nbsp </td>
+<td>acqua corrente</td><td><input type=checkbox name=acqua id=acqua></td>
+</tr>
+<tr>
+<td>&nbsp </td>
+<td>animale domestico</td><td><input type=checkbox name=animale id=animale></td>
+</tr>
+<tr>
+<td>&nbsp </td>
+<td>posto auto</td><td><input type=checkbox name=pauto id=pauto></td>
+</tr>
+</table>
+<table>
+<tr>
+<td>BUNGALOW</td>
+<td>modello</td><td><select name=modello id=modello>
+	   <option>aloa</option>
+	   <option>nevada</option>
+	   <option>costa del sole</option>
+	   </select>
+	   </td>
+	   <td>&nbsp </td>
+</tr>
+<tr>
+<td>&nbsp </td>
+<td>posto auto</td><td>si<input type=radio name=radioPauto id=radioPauto value=1>no<input type=radio name=radioPauto id=radioPauto checked value=0>
+</tr>
+</table>
+<table>
+<tr>
+<td>
+	<input type="button" value="invia la richiesta" name="invia" onClick=calcola(this.form)>
+	<input type="reset" value="Annulla" name="rifare">
+	</td>
+	</tr>
+</table>
+</form>
+</div>
+</div>
+</body>
+</html>

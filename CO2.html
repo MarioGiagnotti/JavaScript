@@ -1,0 +1,40 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <script type="text/javascript" src="comandi.js"></script>
+    <title>Emissioni CO2</title>
+</head>
+<body>
+    <h1>Calcolo delle emissioni di CO<sub>2</sub> all'anno per un'automobile</h1>
+    <form>
+        <table>
+            <tr>
+                <td>Livello di emissioni di CO<sub>2</sub> in g/km </td>
+                <td>
+                    <input type="number" name="livello" required>
+                </td>
+            </tr>
+            <tr>
+                <td>Km percorsi in un anno </td>
+                <td>
+                    <input type="number" name="kmAnno" required>
+                </td>
+            </tr>
+            <tr>
+                <td align="right">
+                    <input type="button" name="invia" value="Calcola" onClick="calcola(this.form)">
+                </td> 
+                <td> 
+                    <input type="reset" name="annulla" value="Annulla">
+                </td>
+            </tr>
+            <tr>
+                <td>Emissione di CO<sub>2</sub> all'anno in kg </td>
+                <td> 
+                    <input type="text" name="emissione" readonly="readonly" placeholder="Risultato in kg">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
